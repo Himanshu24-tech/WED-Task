@@ -13,7 +13,8 @@ public class TeamController {
 
     public void himanshu() {
         System.out.println("Himanshu is Physician.");
-    }//member 1 method
+    }
+
 
     // Member 2: Add the doctor endpoint here.
     
