@@ -17,8 +17,13 @@ public class TeamController {
 
 
     // Member 2: Add the doctor endpoint here.
-    
-    // Member 4: Add the billing endpoint here.
+    // Your method
+
+    public void Harshada() {
+        System.out.println("Harshada is Nurse.");
+    }
+
+}
 
     // Member 5: Add the billing endpoint here.
-}
+
